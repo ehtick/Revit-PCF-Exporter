@@ -27,7 +27,7 @@ Flow control is monadic, through CSharpFunctionalExtensions (CSFE). No null and 
 - Closed sets of cases are C# 15 unions (`public union Readiness(Ready, NotReady);`), handled with an exhaustive
   `switch`. Never `OfType<Case>()` on a sequence of unions: a boxed union is the union, not its case.
 - `Nullable` enabled; warnings are errors; CS8509 (non-exhaustive switch) is an error.
-- The SDK is pinned in `global.json` (.NET 11 SDK, `rollForward: latestFeature`) so unions compile for net8.0.
+- The SDK is pinned in `global.json` (.NET 11 SDK, `rollForward: latestFeature`) so unions compile for net10.0.
 - Domain values are small validated types created through a factory that returns `Result` (e.g. `ProfileName.Create`).
 </types>
 
@@ -49,6 +49,6 @@ Flow control is monadic, through CSharpFunctionalExtensions (CSFE). No null and 
 
 <legacy-projects>
 Shared projects that also compile for Revit 2022/2024 (net48, C# 7.3) cannot use C# 8+ features, `#nullable` included.
-Keep new code that must build there in plain C# 7.3, or put it in a .NET 8-only project. `MEPUtils-2022`/`-2024`
+Keep new code that must build there in plain C# 7.3, or put it in a .NET 10-only project. `MEPUtils-2022`/`-2024`
 currently fail on `#nullable enable` in `CategoryCommands.cs`, `RibbonButtons.cs` and `DevReloadButtonAttribute.cs`.
 </legacy-projects>

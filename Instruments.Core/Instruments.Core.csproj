@@ -6,7 +6,7 @@
 		Spec: docs/instruments/SPEC.md.
 	-->
 	<PropertyGroup>
-		<TargetFramework>net8.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<RootNamespace>Norsyn.Instruments</RootNamespace>
 		<AssemblyName>Norsyn.Instruments.Core</AssemblyName>
 		<LangVersion>latest</LangVersion>

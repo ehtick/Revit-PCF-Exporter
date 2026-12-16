@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net8.0-windows</TargetFramework>
+		<TargetFramework>net10.0-windows</TargetFramework>
 		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
 		<UseWindowsForms>true</UseWindowsForms>
 		<UseWPF>true</UseWPF>
@@ -58,7 +58,7 @@
 		<PackageReference Include="ExcelDataReader" Version="3.6.0" />
 		<PackageReference Include="ExcelDataReader.DataSet" Version="3.6.0" />
 		<PackageReference Include="PDFsharp" Version="6.2.0" />
-		<PackageReference Include="System.Data.OleDb" Version="8.0.1" />
+		<PackageReference Include="System.Data.OleDb" Version="10.0.16" />
 	</ItemGroup>	
 	<Import Project="..\PDFExporter-SHARED\PDFExporter-SHARED.projitems" Label="Shared" />
 	<Import Project="..\revit-shared-utilities-shared\revit-shared-utilities-shared.projitems" Label="Shared" />
